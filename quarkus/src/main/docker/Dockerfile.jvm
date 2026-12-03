@@ -81,7 +81,7 @@
 # https://rh-openjdk.github.io/redhat-openjdk-containers/
 ###
 # https://catalog.redhat.com/en/software/containers/ubi9/openjdk-25/69204893fc0d23c633bf5c29
-FROM registry.access.redhat.com/ubi9/openjdk-25:1.24-5@sha256:4741bf546e9877287a4c3b6fa06f7f1c1bcdbff5c441540feeea62a72c629593
+FROM registry.access.redhat.com/ubi9/openjdk-25:1.24-5.1795613467@sha256:9fcba2840cf64ab36135a0747cf354cc6eeb0a20b1dbfca5d266a40aca5cf14d
 
 ENV LANGUAGE='en_US:en'
 
